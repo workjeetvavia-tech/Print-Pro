@@ -1,0 +1,7 @@
+{
+  "name": "Bulk Print Manager Pro",
+  "description": "A professional desktop-style web application for managing and bulk-printing documents with integrated AI analysis for print optimization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
